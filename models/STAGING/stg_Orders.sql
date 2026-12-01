@@ -6,7 +6,7 @@ With orders as (
         ORDERED_AT as order_date,
         ORDER_TOTAL as amount
 
-    from {{source('Jaffle_Source','raw_orders')}}
+    from {{source('store_source','raw_orders')}}
 
 )
 

@@ -1,5 +1,5 @@
 sources:
-  - name: Jaffle_Source
+  - name: Store_source
     database: dbt_data
     schema: customer_and_order
     tables:

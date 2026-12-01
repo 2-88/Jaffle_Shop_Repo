@@ -4,7 +4,7 @@ with customers as (
         C1 as customer_id,
         C2 as customer_name
 
-    from {{source('Jaffle_Source', 'raw_customers')}}
+    from {{source('store_source', 'raw_customers')}}
     where C1 != 'id' -- exclude header row
 
 )

@@ -1,5 +1,5 @@
 {{ config(
-    schema='jaffle_shop_Schema'
+    schema='customer_and_order'
 ) }}
 
 With orders as (
@@ -10,7 +10,7 @@ With orders as (
         ORDERED_AT as loaded_at,
         ORDER_TOTAL as amount
 
-    from {{source('Jaffle_Source','Orders')}}
+    from {{source('store_source','raw_orders')}}
 
 )
 

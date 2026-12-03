@@ -1,5 +1,5 @@
 {{ config(
-    schema='jaffle_shop_Schema'
+    schema='customer_and_order'
 ) }}
 
 with customers as (
@@ -8,7 +8,7 @@ with customers as (
         C1 as customer_id,
         C2 as customer_name
 
-    from {{source('Jaffle_Source', 'Customers')}}
+    from {{source('store_source', 'raw_customers')}}
     where C1 != 'id' -- exclude header row
 
 )

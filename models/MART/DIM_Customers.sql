@@ -1,5 +1,5 @@
 {{ config(
-    schema='jaffle_shop_Schema'
+    schema='customer_and_order'
 ) }}
 
 

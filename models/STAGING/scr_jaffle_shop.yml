@@ -4,7 +4,7 @@ version: 2
 sources:
   - name: store_source
     database: dbt_data
-    schema: customer_and_order
+    schema: defult
     tables:
       - name: raw_customers
       - name: raw_orders

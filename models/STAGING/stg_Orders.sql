@@ -5,10 +5,10 @@
 With orders as (
 
     select
-        ID as order_id,
-        CUSTOMER as customer_id,
-        ORDERED_AT as loaded_at,
-        ORDER_TOTAL as amount
+        id as order_id,
+        customer as customer_id,
+        ordered_at as loaded_at,
+        order_totalL as amount
 
     from {{source('store_source','raw_orders')}}
 

@@ -25,6 +25,7 @@ clean-targets:
 # Model configurations
 models:
   analytics:
+    +catalog: dbt_data
     +schema: customer_and_order
 
     STAGING:

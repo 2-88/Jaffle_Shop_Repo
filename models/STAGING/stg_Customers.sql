@@ -5,11 +5,11 @@
 with customers as (
 
     select
-        C1 as customer_id,
-        C2 as customer_name
+        id as customer_id,
+        name as customer_name
 
     from {{source('store_source', 'raw_customers')}}
-    where C1 != 'id' -- exclude header row
+    where id != 'id' -- exclude header row
 
 )
 

@@ -9,7 +9,7 @@ with customers as (
         name as customer_name
 
     from {{source('store_source', 'raw_customers')}}
-    where id != 'id' -- exclude header row
+    where id IS NOT NULL
 
 )
 

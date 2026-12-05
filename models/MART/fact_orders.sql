@@ -1,4 +1,6 @@
-
+{{ config(
+    schema='customer_and_order'
+) }}
 
 
 With fact_orders as (select customer_id, order_id, DATEDIFF('day', first_order_date, most_recent_order_date) as recency, number_of_orders as frequency, sum(amount) as amount

@@ -1,4 +1,6 @@
-
+{{ config(
+    schema='customer_and_order'
+) }}
 
 With orders as (
 

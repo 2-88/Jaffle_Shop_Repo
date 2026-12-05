@@ -25,6 +25,7 @@ clean-targets:
 # Model configurations
 models:
   analytics:
+  +schema: customer_and_order
 
     STAGING:
       +materialized: view

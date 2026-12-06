@@ -8,7 +8,7 @@ With orders as (
         id as order_id,
         customer as customer_id,
         ordered_at as loaded_at,
-        order_totalL as amount
+        order_total as amount
 
     from {{source('store_source','raw_orders')}}
 

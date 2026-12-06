@@ -1,5 +1,4 @@
 
-
 # Project name
 name: 'analytics'
 version: '1.0.0'
@@ -32,6 +31,5 @@ models:
       +materialized: view
 
     MART:
-      +catalog: dbt_data
-      +schema: customer_and_order
-        +materialized: table
+      +materialized: table
+

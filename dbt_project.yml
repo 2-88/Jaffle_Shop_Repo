@@ -32,4 +32,6 @@ models:
       +materialized: view
 
     MART:
-      +materialized: table
+      +catalog: dbt_data
+      +schema: customer_and_order
+        +materialized: table

@@ -3,7 +3,9 @@
 ) }}
 
 
-
+{{ config(
+    schema='customer_and_order'
+) }}
 With customer_orders as (
 
     select

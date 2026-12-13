@@ -1,7 +1,7 @@
 
 {{ config(
     schema='customer_and_order',
-    materialized='table'
+    materialized='increamental'
 ) }}
 
 WITH fact_orders AS (
@@ -26,3 +26,7 @@ WITH fact_orders AS (
 
 SELECT *
 FROM fact_orders
+{% if is_incremental() %}
+    -- this filter will only be applied on an incremental run
+    where first_order_date > (select max(first_order_date) from {{ this }}) 
+{% endif %}

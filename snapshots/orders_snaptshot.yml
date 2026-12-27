@@ -1,0 +1,10 @@
+version: 2
+
+snapshots:
+  - name: orders_snapshot
+    relation: source('store_source', 'raw_orders')
+    config:
+      schema: customer_and_order
+      unique_key: id
+      strategy: timestamp
+      updated_at: ordered_at

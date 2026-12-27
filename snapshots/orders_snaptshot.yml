@@ -4,8 +4,8 @@ snapshots:
   - name: orders_snapshot
     relation: source('store_source', 'raw_orders')
     config:
-      catalog: dbt_data
-      schema: customer_and_order
+     
+      
       unique_key: id
       strategy: timestamp
       updated_at: ordered_at
